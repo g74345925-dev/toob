@@ -1,0 +1,2 @@
+[functions.channel-avatar]
+verify_jwt = false
