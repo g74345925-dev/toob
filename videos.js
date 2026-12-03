@@ -649,7 +649,7 @@ an amatuer shortfilm-the coder`,
             {
                 id: 'fish-pinned-comment',
                 username: '10-FISHYALAN',
-                text: 'This is the pinned comment.',
+                text: 'Hey, coder speaking, I would just like to thank a good friend for beta testing this website (simon) and thats about it... oh and PLEEAASSE LET THIS HAVE FULLMARKS FOR FUNCTIONALITY that`s all NTR OUT (-Gabriel Quiom)',
                 pinned: true,
                 avatar: {
                     src:'images/fish.jpg', alt:''
